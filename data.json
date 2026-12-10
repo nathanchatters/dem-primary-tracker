@@ -20011,6 +20011,12 @@
   },
   {
     "date": "2026-11-13",
+    "candidate": "Sanders",
+    "pct": 2.0,
+    "source": "270toWin avg"
+  },
+  {
+    "date": "2026-11-13",
     "candidate": "Moore",
     "pct": 1.0,
     "source": "270toWin avg"
@@ -23106,6 +23112,36 @@
     "source": "270toWin avg"
   },
   {
+    "date": "2026-12-07",
+    "candidate": "Harris",
+    "pct": 24.0,
+    "source": "270toWin avg"
+  },
+  {
+    "date": "2026-12-07",
+    "candidate": "Newsom",
+    "pct": 13.8,
+    "source": "270toWin avg"
+  },
+  {
+    "date": "2026-12-07",
+    "candidate": "Ocasio-Cortez",
+    "pct": 11.6,
+    "source": "270toWin avg"
+  },
+  {
+    "date": "2026-12-07",
+    "candidate": "Buttigieg",
+    "pct": 11.4,
+    "source": "270toWin avg"
+  },
+  {
+    "date": "2026-12-07",
+    "candidate": "Shapiro",
+    "pct": 4.8,
+    "source": "270toWin avg"
+  },
+  {
     "date": "2026-12-08",
     "candidate": "Harris",
     "pct": 30.3,
@@ -23126,6 +23162,12 @@
   {
     "date": "2026-12-08",
     "candidate": "Ocasio-Cortez",
+    "pct": 9.0,
+    "source": "270toWin avg"
+  },
+  {
+    "date": "2026-12-08",
+    "candidate": "El-Sayed",
     "pct": 9.0,
     "source": "270toWin avg"
   },
@@ -23246,6 +23288,126 @@
   {
     "date": "2026-12-08",
     "candidate": "Walz",
+    "pct": 0.0,
+    "source": "270toWin avg"
+  },
+  {
+    "date": "2026-12-10",
+    "candidate": "Harris",
+    "pct": 21.6,
+    "source": "270toWin avg"
+  },
+  {
+    "date": "2026-12-10",
+    "candidate": "Newsom",
+    "pct": 12.6,
+    "source": "270toWin avg"
+  },
+  {
+    "date": "2026-12-10",
+    "candidate": "Ossoff",
+    "pct": 12.3,
+    "source": "270toWin avg"
+  },
+  {
+    "date": "2026-12-10",
+    "candidate": "Ocasio-Cortez",
+    "pct": 12.2,
+    "source": "270toWin avg"
+  },
+  {
+    "date": "2026-12-10",
+    "candidate": "Buttigieg",
+    "pct": 11.6,
+    "source": "270toWin avg"
+  },
+  {
+    "date": "2026-12-10",
+    "candidate": "El-Sayed",
+    "pct": 9.0,
+    "source": "270toWin avg"
+  },
+  {
+    "date": "2026-12-10",
+    "candidate": "Kelly",
+    "pct": 4.7,
+    "source": "270toWin avg"
+  },
+  {
+    "date": "2026-12-10",
+    "candidate": "Shapiro",
+    "pct": 4.4,
+    "source": "270toWin avg"
+  },
+  {
+    "date": "2026-12-10",
+    "candidate": "Beshear",
+    "pct": 3.0,
+    "source": "270toWin avg"
+  },
+  {
+    "date": "2026-12-10",
+    "candidate": "Pritzker",
+    "pct": 2.8,
+    "source": "270toWin avg"
+  },
+  {
+    "date": "2026-12-10",
+    "candidate": "Booker",
+    "pct": 2.5,
+    "source": "270toWin avg"
+  },
+  {
+    "date": "2026-12-10",
+    "candidate": "Whitmer",
+    "pct": 2.0,
+    "source": "270toWin avg"
+  },
+  {
+    "date": "2026-12-10",
+    "candidate": "Khanna",
+    "pct": 1.0,
+    "source": "270toWin avg"
+  },
+  {
+    "date": "2026-12-10",
+    "candidate": "Moore",
+    "pct": 1.0,
+    "source": "270toWin avg"
+  },
+  {
+    "date": "2026-12-10",
+    "candidate": "Warnock",
+    "pct": 1.0,
+    "source": "270toWin avg"
+  },
+  {
+    "date": "2026-12-10",
+    "candidate": "Emanuel",
+    "pct": 0.5,
+    "source": "270toWin avg"
+  },
+  {
+    "date": "2026-12-10",
+    "candidate": "Gallego",
+    "pct": 0.0,
+    "source": "270toWin avg"
+  },
+  {
+    "date": "2026-12-10",
+    "candidate": "Murphy",
+    "pct": 0.0,
+    "source": "270toWin avg"
+  },
+  {
+    "date": "2026-12-10",
+    "candidate": "Polis",
+    "pct": 0.0,
+    "source": "270toWin avg"
+  },
+  {
+    "date": "2026-12-10",
+    "candidate": "Van Hollen",
     "pct": 0.0,
     "source": "270toWin avg"
   }
